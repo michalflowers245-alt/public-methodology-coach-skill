@@ -33,4 +33,4 @@
 
 ## 许可与反馈
 
-问题反馈请使用 [GitHub Issues](https://github.com/michalflowers245-alt/public-methodology-coach-skill/issues)，不要提交账号、私密对话或无权公开的资料。MIT 仅覆盖原创 Skill 指令与原创分析；原帖、文章、采访、引文、影像和标志仍归各自权利人。具体许可证文本见 [LICENSE](LICENSE)，许可范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+问题反馈请使用 [GitHub Issues](https://github.com/michalflowers245-alt/public-methodology-coach-skill/issues)，不要提交账号、私密对话或无权公开的资料。提交修改前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [设计参考](DESIGN_REFERENCES.md)。MIT 仅覆盖原创 Skill 指令与原创分析；原帖、文章、采访、引文、影像和标志仍归各自权利人。具体许可证文本见 [LICENSE](LICENSE)，许可范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)，维护历史见 [CHANGELOG.md](CHANGELOG.md)。
