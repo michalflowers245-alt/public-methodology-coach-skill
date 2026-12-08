@@ -34,3 +34,7 @@
 ## 许可与反馈
 
 问题反馈请使用 [GitHub Issues](https://github.com/michalflowers245-alt/public-methodology-coach-skill/issues)，不要提交账号、私密对话或无权公开的资料。提交修改前请阅读 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [设计参考](DESIGN_REFERENCES.md)。MIT 仅覆盖原创 Skill 指令与原创分析；原帖、文章、采访、引文、影像和标志仍归各自权利人。具体许可证文本见 [LICENSE](LICENSE)，许可范围见 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)，维护历史见 [CHANGELOG.md](CHANGELOG.md)。
+
+## 当前公开整理材料复核（2026-12-08）
+
+当前公开分支包含 `孙宇晨思想与方法总版.md`，文件记载其整理自 X 原帖、本人长文、采访和 YouTube ASR，并含有直接引文与转写归纳。仓库未记录允许公开再分发这份整理材料的授权，因此许可状态按**未核实**处理；该文件仍可从 GitHub 下载，且不受 MIT 覆盖。`LICENSE-SCOPE.md` 是范围说明，不构成授权。核实相应权利和许可前，请勿复用或再发布；若无法确认，后续公开版应移除或替换该文件。此次没有修改整理材料。
