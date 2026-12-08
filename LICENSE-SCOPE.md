@@ -1,7 +1,5 @@
 # License scope
 
-The MIT License applies only to original Skill instructions and original analysis written for this project. It does not apply to 孙宇晨’s original posts, articles, interview statements, recordings, quotations, the contents of `articles/`, `transcripts/`, or `posts/`, or any third-party marks and images.
+The MIT License applies to the original general-purpose Skill instructions and documentation in the current public branch. The current branch contains no bundled author-specific transcript compilation.
 
-## 2026-12-08 public-material review
-
-The current public branch contains `孙宇晨思想与方法总版.md`, described as a compilation from X posts, a long-form article, interviews, and YouTube ASR, with direct quotations and transcript-derived analysis. The repository does not document permission to redistribute this compilation, so its permission status is unverified. It remains downloadable from GitHub and is not covered by MIT. This notice grants no permission. Confirm the relevant rights before reuse; if they cannot be confirmed, remove or replace the file in a future public release.
+Earlier Git commits may retain the previously published third-party-derived compilation. History was preserved with a normal commit and was not rewritten; those historical materials are not covered by MIT and their redistribution permission was not documented.
