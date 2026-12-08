@@ -13,3 +13,7 @@
 - Generalized the Skill to analyze user-provided public sources without impersonating a named author.
 - Removed the author-specific third-party compilation from the current `main` tree because redistribution permission was not documented.
 - Preserved Git history; earlier commits may still contain the previous file.
+
+## 2026-12-08 README navigation
+
+- Linked the design-reference record from the project homepage and aligned the reference notes with the current generic Skill scope.

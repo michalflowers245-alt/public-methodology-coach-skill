@@ -27,4 +27,4 @@
 
 ## 隐私、许可与反馈
 
-本仓库没有服务端或运行依赖。用户提交的内容由其 AI 平台设置处理。MIT 只覆盖当前公开分支的原创 Skill 与说明。旧提交历史仍可能保留先前发布的第三方整理文件；本次保留历史，没有强推。问题反馈见 [GitHub Issues](https://github.com/michalflowers245-alt/public-methodology-coach-skill/issues)，维护信息见 [CONTRIBUTING.md](CONTRIBUTING.md)、[CHANGELOG.md](CHANGELOG.md) 和 [LICENSE-SCOPE.md](LICENSE-SCOPE.md)。
+本仓库没有服务端或运行依赖。用户提交的内容由其 AI 平台设置处理。MIT 只覆盖当前公开分支的原创 Skill 与说明。旧提交历史仍可能保留先前发布的第三方整理文件；本次保留历史，没有强推。问题反馈见 [GitHub Issues](https://github.com/michalflowers245-alt/public-methodology-coach-skill/issues)，维护信息见 [CONTRIBUTING.md](CONTRIBUTING.md)、[CHANGELOG.md](CHANGELOG.md)、[LICENSE-SCOPE.md](LICENSE-SCOPE.md) 和 [DESIGN_REFERENCES.md](DESIGN_REFERENCES.md)。
